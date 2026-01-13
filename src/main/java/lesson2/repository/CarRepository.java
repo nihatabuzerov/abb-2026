@@ -13,8 +13,8 @@ public interface CarRepository {
 
     void saveCar(Car car);
 
-    void deleteCarById(int id);
+    boolean deleteCarById(int id);
 
-    void updateCar(int id, Car carDto);
+    boolean updateCar(int id, Car carDto);
 
 }

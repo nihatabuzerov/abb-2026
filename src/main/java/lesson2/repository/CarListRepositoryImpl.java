@@ -26,12 +26,14 @@ public class CarListRepositoryImpl implements CarRepository {
     }
 
     @Override
-    public void deleteCarById(int id) {
+    public boolean deleteCarById(int id) {
 
+        return false;
     }
 
     @Override
-    public void updateCar(int id, Car carDto) {
+    public boolean updateCar(int id, Car carDto) {
 
+        return false;
     }
 }

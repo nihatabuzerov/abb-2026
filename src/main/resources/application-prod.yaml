@@ -1,0 +1,5 @@
+server:
+  port: 9090   # production üçün fərqli port
+
+app:
+  env: prod   # production environment
